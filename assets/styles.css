@@ -101,3 +101,32 @@ form{border-radius:12px}
 @media(max-width:900px){.why-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
 @media(max-width:600px){.bbb-quote{flex-direction:column;align-items:flex-start}.why-asb{padding:60px 0}}
 .bbb-quote{flex-direction:column;align-items:flex-start;gap:12px}
+/* Threshold checker tool (Nov 2026) */
+.tool{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0;box-shadow:0 10px 30px rgba(6,47,68,.08)}
+.tool fieldset{border:0;padding:0;margin:0 0 18px}
+.tool legend{font-weight:900;color:var(--navy);font-size:1.05rem;margin-bottom:8px}
+.tool-row{display:grid;gap:6px;margin:12px 0}
+.tool-row label{font-weight:750;color:var(--navy)}
+.tool select,.tool input{font:inherit;font-size:18px;min-height:48px;padding:8px 12px;border:1.5px solid #6d8590;border-radius:10px;background:#fff;color:var(--ink);max-width:100%}
+.stepper{display:flex;align-items:stretch;gap:8px;max-width:280px}
+.stepper input{flex:1;min-width:0;text-align:center}
+.stepper button{min-width:48px;min-height:48px;border:1.5px solid var(--navy);background:var(--aqua2);color:var(--navy);font-size:1.4rem;font-weight:900;border-radius:10px;cursor:pointer}
+.tool .button{border:0;cursor:pointer;font:inherit;font-weight:800}
+.tool-hint{font-size:.95rem;color:var(--muted)}
+.tool-out{margin-top:16px;padding:14px 16px;border-radius:12px;background:#f4fbfc;border:1px solid var(--line)}
+.tool-out .ok{color:#14532d}.tool-out .warn{color:#7a3a12}.tool-out .bad{color:#9b1c1c}
+.tool :focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+.checked{font-size:.95rem;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.th-caster{animation:thRoll 6s ease-in-out infinite alternate}}
+@keyframes thRoll{from{transform:translateX(0)}to{transform:translateX(26px)}}
+/* Contrast fix (Nov 2026): white button text on a deeper copper meets 4.5:1 */
+.button,.nav-cta{background:#b4531a;border-color:#b4531a}
+.button:hover,.nav-cta:hover{background:#9a4a18;border-color:#9a4a18}
+.button.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.section-no{color:#b4531a}
+/* Compact hero for long headlines so calls to action stay in the first screen */
+.hero-tight .hero-grid{min-height:auto;padding-block:34px}
+.hero-tight h1{font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.02}
+.hero-tight .hero-figure svg{max-height:340px}
+.sources .kicker{color:#7fe0e6}
+.mobile-call{background:#b4531a}

@@ -1,0 +1,279 @@
+{
+ "character": {
+  "name": "Otis",
+  "role": "Roll-in shower planning helper",
+  "greeting": "Hi, I'm Otis. I help people plan roll-in and curbless showers: sizes, thresholds, drains, seats and grab bars. Ask me a question or pick one below.",
+  "bubble": "Hi, I'm Otis. Planning a roll-in shower?",
+  "colors": {
+   "skin": "#8d5a3b",
+   "hair": "#2b2b2b",
+   "outfit": "#0a4660",
+   "accent": "#e87f42"
+  },
+  "hairStyle": "short",
+  "accessory": "headset",
+  "faceShape": "square"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#quote",
+ "quickReplies": [
+  "What size do I need?",
+  "How high can the threshold be?",
+  "Slab or crawlspace?",
+  "Shower after a stroke",
+  "How do quotes work?",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "What size do I need?",
+  "How high can the threshold be?",
+  "How do quotes work?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "rollin-size",
+   "patterns": [
+    "what size roll in shower do i need",
+    "roll in shower dimensions",
+    "how big is a roll in shower",
+    "30 by 60 shower",
+    "minimum roll in shower size"
+   ],
+   "answer": "The ADA standard roll-in is at least 30 by 60 inches inside with a 60-inch open entry. An alternate roll-in is 36 by 60. Homes can size to the person. See <a href=\"/roll-in-shower-dimensions/\">roll-in shower dimensions</a> and its size checker.",
+   "followups": [
+    "How high can the threshold be?",
+    "Small bathroom?"
+   ]
+  },
+  {
+   "id": "threshold",
+   "patterns": [
+    "how high can the threshold be",
+    "threshold height",
+    "shower lip height",
+    "half inch threshold",
+    "can a wheelchair roll over the lip"
+   ],
+   "answer": "For a roll-in, the threshold should be ½ inch or less, and a lip over ¼ inch should be beveled. Try our <a href=\"/roll-in-shower-threshold-height/\">threshold and slope checker</a>.",
+   "followups": [
+    "Slab or crawlspace?",
+    "Shower chair casters?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "casters",
+   "patterns": [
+    "shower chair casters",
+    "shower chair gets stuck",
+    "commode chair wont roll in",
+    "small wheels catch"
+   ],
+   "answer": "Small swivel casters on shower chairs catch on square edges more than big wheelchair wheels do. A long, gentle bevel helps. The <a href=\"/roll-in-shower-threshold-height/\">threshold checker</a> explains what to look for.",
+   "followups": [
+    "How high can the threshold be?"
+   ]
+  },
+  {
+   "id": "slab",
+   "patterns": [
+    "slab or crawlspace",
+    "concrete slab shower",
+    "curbless shower on slab",
+    "crawlspace shower floor",
+    "second floor curbless shower",
+    "upstairs roll in shower"
+   ],
+   "answer": "What is under the floor changes the job. Slabs are cut and trenched, crawlspace floors are lowered between joists, and upper floors are limited by joist depth. Read <a href=\"/blog/curbless-shower-slab-vs-crawlspace/\">curbless showers on a slab, crawlspace or upper floor</a>.",
+   "followups": [
+    "How high can the threshold be?",
+    "Drain size?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "stroke",
+   "patterns": [
+    "shower after a stroke",
+    "stroke one side weakness",
+    "hemiplegia shower",
+    "which side grab bars stroke",
+    "stroke survivor shower"
+   ],
+   "answer": "Plan around the stronger side: seat on the side the person turns toward, valve and hand shower within the strong hand's reach, and bars for both entering and leaving. See <a href=\"/blog/shower-after-a-stroke/\">shower setup after a stroke</a>, and ask the therapist to confirm.",
+   "followups": [
+    "Seats and benches?",
+    "Grab bar heights?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "transfer",
+   "patterns": [
+    "wheelchair transfer",
+    "transfer to shower seat",
+    "slide onto shower bench",
+    "transfer bench"
+   ],
+   "answer": "A level seat, a chair parked on the stronger side and a bar where the hand lands make transfers smoother. Our <a href=\"/wheelchair-shower-transfer-guide/\">transfer guide</a> covers the setup. A therapist should teach the move itself.",
+   "followups": [
+    "Seats and benches?"
+   ]
+  },
+  {
+   "id": "seats",
+   "patterns": [
+    "seats and benches",
+    "shower seat height",
+    "folding shower seat",
+    "shower bench"
+   ],
+   "answer": "Shower seats are often set 17 to 19 inches high, matched to the wheelchair seat when possible, with solid blocking behind. Compare options in <a href=\"/shower-seats-benches/\">shower seats and benches</a>.",
+   "followups": [
+    "Grab bar heights?"
+   ]
+  },
+  {
+   "id": "grab-heights",
+   "patterns": [
+    "grab bar heights",
+    "where do grab bars go in a roll in shower",
+    "grab bar placement roll in",
+    "how high grab bars"
+   ],
+   "answer": "The ADA reference height is 33 to 36 inches to the top of the bar, with bars set into blocking. See <a href=\"/grab-bars-accessories/\">grab bars, hand showers and controls</a>.",
+   "followups": [
+    "Seats and benches?"
+   ]
+  },
+  {
+   "id": "drain",
+   "patterns": [
+    "drain size",
+    "linear drain",
+    "trench drain",
+    "center drain",
+    "water getting out of curbless shower",
+    "splash"
+   ],
+   "answer": "Curbless showers rely on slope, drain placement and spray direction to keep water in. Read <a href=\"/blog/roll-in-shower-drainage-splash-control/\">curbless drainage and splash control</a> and the <a href=\"/tub-to-shower-conversion-drain-size/\">drain size guide</a>.",
+   "followups": [
+    "Slab or crawlspace?"
+   ]
+  },
+  {
+   "id": "pans",
+   "patterns": [
+    "shower pan",
+    "roll in shower pan",
+    "barrier free pan",
+    "which pan should i buy"
+   ],
+   "answer": "Pans set the footprint, drain spot and entry height. Compare them in <a href=\"/roll-in-shower-pans/\">roll-in shower pans</a> or browse the <a href=\"/products/\">pan and package pages</a>.",
+   "followups": [
+    "How high can the threshold be?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "kits",
+   "patterns": [
+    "roll in shower kit",
+    "shower kit",
+    "what comes in a kit"
+   ],
+   "answer": "Kits usually include a pan and wall panels, but not always the valve, seat or bars. See <a href=\"/roll-in-shower-kits/\">what a roll-in kit includes</a>.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "ada-home",
+   "patterns": [
+    "does my home need to be ada",
+    "is ada required at home",
+    "ada compliant shower home"
+   ],
+   "answer": "Private homes are generally not required to follow the ADA Standards, but many use the dimensions as a guide. See <a href=\"/ada-showers/\">ADA showers explained</a>.",
+   "followups": [
+    "What size do I need?"
+   ]
+  },
+  {
+   "id": "small-bath",
+   "patterns": [
+    "small bathroom",
+    "tight bathroom",
+    "small bathroom roll in",
+    "5 by 8 bathroom"
+   ],
+   "answer": "A roll-in can often fit a small bathroom with overlapping clear space, a curtain instead of glass and a wall-hung sink. Read <a href=\"/small-bathroom-roll-in-showers/\">roll-in showers for small bathrooms</a>.",
+   "followups": [
+    "What size do I need?"
+   ]
+  },
+  {
+   "id": "rollin-vs-walkin",
+   "patterns": [
+    "roll in vs walk in shower",
+    "difference between roll in and walk in",
+    "walk in shower or roll in"
+   ],
+   "answer": "A walk-in usually keeps a low curb; a roll-in has a ½-inch-or-less entry and room for a shower wheelchair. See <a href=\"/roll-in-vs-walk-in-shower/\">roll-in vs walk-in</a>.",
+   "followups": [
+    "How high can the threshold be?"
+   ]
+  },
+  {
+   "id": "diy",
+   "patterns": [
+    "diy roll in shower",
+    "install it myself",
+    "can i install a roll in shower myself"
+   ],
+   "answer": "Some steps are DIY-friendly, but waterproofing, floor and drain work leave little room for error. Read <a href=\"/diy-roll-in-shower/\">DIY roll-in shower: what to keep and what to hire</a>.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "caregiver-room",
+   "patterns": [
+    "caregiver room in shower",
+    "help someone shower",
+    "assisted bathing shower"
+   ],
+   "answer": "A helper needs room to stand, reach the hand shower and protect their back. See <a href=\"/blog/caregiver-assisted-shower-design/\">caregiver-assisted showering</a>.",
+   "followups": [
+    "Seats and benches?"
+   ]
+  },
+  {
+   "id": "cost-site",
+   "patterns": [
+    "how much does a roll in shower cost",
+    "roll in shower price",
+    "cost of roll in shower"
+   ],
+   "answer": "Every bathroom is different, so installed work is quoted for your home. Call {phone} or {quote}. Our <a href=\"/roll-in-shower-cost/\">cost guide</a> explains what moves a quote, using published national surveys.",
+   "followups": [
+    "How do quotes work?",
+    "Funding help?"
+   ]
+  },
+  {
+   "id": "funding-site",
+   "patterns": [
+    "funding help",
+    "help paying for a roll in shower",
+    "grants for accessible shower",
+    "va grant shower"
+   ],
+   "answer": "Original Medicare generally does not pay for bathroom changes, but Medicaid waivers, VA programs and some Medicare Advantage plans may help. See <a href=\"/funding-accessible-bathroom/\">funding an accessible bathroom</a> and <a href=\"/veterans-accessible-showers/\">VA grants</a>.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  }
+ ]
+}

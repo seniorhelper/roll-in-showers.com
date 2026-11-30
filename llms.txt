@@ -7,7 +7,15 @@ Provider website: https://www.agingsafelybaths.com/
 Phone: 1-888-779-2284
 Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 Process: quotes can start by phone or from photos; once a customer chooses a shower and places a deposit, an Aging Safely Baths technician does a full in-person site visit (measurements, photos, options, questions) before installation day.
-Editorial update: 2026-11-17
+Editorial update: 2026-11-30
+
+## Key facts about the provider
+- Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012; BBB accredited (A+) since 2012.
+- Phone: 1-888-779-2284. Email: sales@agingsafelybaths.com.
+- Service area: all 50 US states (installation by factory-certified installers); Canada supply-only.
+- Brands: Bestbath (preferred showers, the only fully USA-made line carried), Hydro Dimensions (preferred tubs), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane (Bestbath), ANZZI.
+- Pricing: installed work is quoted individually. Call for a free quote by phone, by the quote form, or from photos.
+- No bathing product can eliminate fall risk; products are designed to help reduce it. Talk with a doctor or occupational therapist about individual needs.
 
 ## Key facts used on this site
 - Standard roll-in shower (2010 ADA Standards §608.2.2): 30 in. wide × 60 in. deep minimum clear inside, 60 in. entry, 30 × 60 in. clearance; threshold ½ in. max (§608.7).
@@ -18,6 +26,10 @@ Editorial update: 2026-11-17
 - Original Medicare generally does not cover bathroom remodels; VA HISA, SAH/SHA, Medicaid HCBS waivers, USDA 504 and IRS Pub 502 are explained with official links.
 
 ## Guides
+- [Roll-In Shower Threshold Height: Check the Lip First](https://roll-in-showers.com/roll-in-shower-threshold-height/): Interactive threshold and slope checker. ADA §303 and §608.7 rules for lips, bevels and ramps (½ in. max for roll-ins), why shower-chair casters catch, how low entries are built and what to do if a lip is too tall.
+- [Curbless Shower on a Slab or Crawlspace: What Changes](https://roll-in-showers.com/blog/curbless-shower-slab-vs-crawlspace/): How the floor structure changes a curbless shower job: slab cutting and post-tension checks, lowering between joists over a crawlspace or basement, IRC joist notching limits, upper floors and ceilings below.
+- [Shower After a Stroke: Put Everything on the Strong Side](https://roll-in-showers.com/blog/shower-after-a-stroke/): Shower setup for one-side weakness: seat side, single-lever valve and hand shower reach, anti-scald settings, grab bar placement for entering and leaving, layouts compared.
+- [Accessibility Statement](https://roll-in-showers.com/accessibility/): How the site works toward WCAG 2.2 AA, known limits, and phone/email help.
 - [Standard Shower Sizes: Chart, Code Minimum & Aging Fit](https://roll-in-showers.com/standard-shower-sizes/): Common stall and tub-replacement shower sizes (30x30 to 60x36), the IRC P2708.1 900 sq in minimum and 22 in opening, and which sizes fit a seat, a walker, a wheelchair or a caregiver.
 - [Tub to Shower Conversion Drain Size: 1-1/2 or 2 Inch?](https://roll-in-showers.com/tub-to-shower-conversion-drain-size/): IRC, IPC and UPC trap sizes for the tub you remove and the shower you add, shower gpm tiers, slab vs crawlspace drain moves, and a pre-check before buying a pan.
 - [Roll-In Showers, Clearly Explained](https://roll-in-showers.com/): Plan roll-in showers with clear guidance on entry design, wheelchair approach, kit and pan choice. Compare options, avoid common mistakes, and request help.
