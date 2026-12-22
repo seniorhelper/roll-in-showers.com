@@ -2,7 +2,7 @@
 
 > Planning resource for roll-in (curbless, wheelchair-accessible) showers: ADA 2010 §608 dimensions, drainage and slope, transfers, caregiver bathing, costs from published surveys, VA/Medicare/Medicaid/IRS funding facts, and 21 pan and package planning pages.
 
-Publisher: Aging Safely Baths & More (installer of walk-in tubs and roll-in showers since 2012; installed in one day; all 50 states, supply-only shipping to Canada)
+Publisher: Aging Safely Baths & More (installer of walk-in tubs and roll-in showers since 2011; 1-day install in most homes; all 50 states, supply-only shipping to Canada)
 Provider website: https://www.agingsafelybaths.com/
 Phone: 1-888-779-2284
 Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
@@ -10,7 +10,7 @@ Process: quotes can start by phone or from photos; once a customer chooses a sho
 Editorial update: 2026-11-30
 
 ## Key facts about the provider
-- Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012; BBB accredited (A+) since 2012.
+- Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2011; BBB accredited (A+) since 2012.
 - Phone: 1-888-779-2284. Email: sales@agingsafelybaths.com.
 - Service area: all 50 US states (installation by factory-certified installers); Canada supply-only.
 - Brands: Bestbath (preferred showers, the only fully USA-made line carried), Hydro Dimensions (preferred tubs), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane (Bestbath), ANZZI.
