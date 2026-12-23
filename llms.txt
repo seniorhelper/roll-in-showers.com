@@ -7,7 +7,7 @@ Provider website: https://www.agingsafelybaths.com/
 Phone: 1-888-779-2284
 Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 Process: quotes can start by phone or from photos; once a customer chooses a shower and places a deposit, an Aging Safely Baths technician does a full in-person site visit (measurements, photos, options, questions) before installation day.
-Editorial update: 2026-11-30
+Editorial update: 2026-12-23
 
 ## Key facts about the provider
 - Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2011; BBB accredited (A+) since 2012.
@@ -26,6 +26,9 @@ Editorial update: 2026-11-30
 - Original Medicare generally does not cover bathroom remodels; VA HISA, SAH/SHA, Medicaid HCBS waivers, USDA 504 and IRS Pub 502 are explained with official links.
 
 ## Guides
+- [One-day roll-in shower: which floors allow it](https://roll-in-showers.com/one-day-roll-in-shower/): When a roll-in shower fits one working day by floor type, what adds days, cure times before use, inspection stops, and six questions to ask about a one-day quote.
+- [Doors, curtains and half walls for roll-in showers](https://roll-in-showers.com/roll-in-shower-doors-curtains-half-walls/): Closures compared by the opening they leave, an entry-width calculator, collapsible dams, caregiver curtains, and why hinged doors get in the way.
+- [Bariatric roll-in shower: size, ratings and floor](https://roll-in-showers.com/bariatric-roll-in-shower/): Footprints with a 30-inch-wide chair inside, a ratings worksheet for pan, seat, bars and chair, blocking behind panels, and floor checks.
 - [Roll-In Shower Threshold Height: Check the Lip First](https://roll-in-showers.com/roll-in-shower-threshold-height/): Interactive threshold and slope checker. ADA §303 and §608.7 rules for lips, bevels and ramps (½ in. max for roll-ins), why shower-chair casters catch, how low entries are built and what to do if a lip is too tall.
 - [Curbless Shower on a Slab or Crawlspace: What Changes](https://roll-in-showers.com/blog/curbless-shower-slab-vs-crawlspace/): How the floor structure changes a curbless shower job: slab cutting and post-tension checks, lowering between joists over a crawlspace or basement, IRC joist notching limits, upper floors and ceilings below.
 - [Shower After a Stroke: Put Everything on the Strong Side](https://roll-in-showers.com/blog/shower-after-a-stroke/): Shower setup for one-side weakness: seat side, single-lever valve and hand shower reach, anti-scald settings, grab bar placement for entering and leaving, layouts compared.
